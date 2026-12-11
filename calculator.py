@@ -58,14 +58,24 @@
 # To track the first first we do "git add"
 # life cycle of this first we have 
 # Untracked files--add to stage -- comit--push.
+#git restore --stage calculator.py: it will only restored staged one not commited one
+
+# git add calculator.py  - here i can add multiple file along with "calculator.py" 
+# or naku oka 10 files unay 10 statge(add) cheyali ante-- "git add." ila "." pedithe curent directory lo una anni files add aypotayi.
+# git add filename ==one file will be stage.
+# git add. == all files in a current directory(folder)
+# git add -a == stage all files in that entire repository(directory)
+# git status
+# git commit -m "Added code for all aggregations - hanuma" ==  *-m* stands for "main". ila oka message kuda istunam,in real time,mana ID details istam.
+# commit lo we can see all detail id, when , what we did ani.
+#git revert HEAD: first commit chesaka rever cheyagalam if i want to revert.
 
 
 def add(a, b):
     return a + b
 
-
 def substract(a, b):
-    return a - b
+    return a - b-2-3
 
 
 def multiply(a, b):
@@ -86,12 +96,3 @@ print("substraction:2-3=", substract(2, 3))
 print("multiply:2*3=", multiply(2, 3))
 print("division:2//3=", divide(2, 3))
 
-# git add calculator.py  - here i can add multiple file along with "calculator.py" 
-# or naku oka 10 files unay 10 statge(add) cheyali ante-- "git add." ila "." pedithe curent directory lo una anni files add aypotayi.
-# git add filename ==one file will be stage.
-# git add. == all files in a current directory(folder)
-# git add -a == stage all files in that entire repository(directory)
-# git status
-
-# git commit -m "Added code for all aggregations - hanuma" ==  *-m* stands for "main". ila oka message kuda istunam,in real time,mana ID details istam.
-# commit lo we can see all detail id, when , what we did ani.
