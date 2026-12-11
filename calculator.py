@@ -55,9 +55,9 @@
 # Code ni git loki push cheyakamundu we have to check status of the data.
 # first git init chyeali the very first time chesinapudu it will show empty bcz first time e are pushing code.
 # And it will create **.git** folder when we do git init. in tis case gitstaus cheste naku "Untracked files:" o/p vastundi enduk ante ah file related em github intha varaku nenu store cheyaledu.
-to track the first first we do "git add"
-life cycle of this first we have 
-Untracked files--add to stage -- comit--push.
+# To track the first first we do "git add"
+# life cycle of this first we have 
+# Untracked files--add to stage -- comit--push.
 
 
 def add(a, b):
@@ -71,6 +71,8 @@ def substract(a, b):
 def multiply(a, b):
     return a * b
 
+def multiply(c, d):
+    return c * d
 
 def divide(u, r):
     if r == 0:
@@ -84,4 +86,12 @@ print("substraction:2-3=", substract(2, 3))
 print("multiply:2*3=", multiply(2, 3))
 print("division:2//3=", divide(2, 3))
 
-git add calculator.py
+# git add calculator.py  - here i can add multiple file along with "calculator.py" 
+# or naku oka 10 files unay 10 statge(add) cheyali ante-- "git add." ila "." pedithe curent directory lo una anni files add aypotayi.
+# git add filename ==one file will be stage.
+# git add. == all files in a current directory(folder)
+# git add -a == stage all files in that entire repository(directory)
+# git status
+
+# git commit -m "Added code for all aggregations - hanuma" ==  *-m* stands for "main". ila oka message kuda istunam,in real time,mana ID details istam.
+# commit lo we can see all detail id, when , what we did ani.
